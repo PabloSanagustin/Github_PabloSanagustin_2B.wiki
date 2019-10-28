@@ -59,7 +59,7 @@
 
 
 
-|   Heroes	|   Hazañas	|   Armas	|   Monstruos	|
+|   Héroes	|   Hazañas	|   Armas	|   Monstruos	|
 |:-:	|:-:	|:-:	|---	|
 |   Hércules	|   12 Trabajos	|   Fuerza	|   Cerbero	|
 |   Ulises	|   Asalto de troya, llegar a casa...	|   Arco	|   Polifemo	|
