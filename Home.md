@@ -7,7 +7,7 @@
 ![](https://sigificadoyorigen.files.wordpress.com/2010/06/enano_grumpy.jpg)
 2. Fuego
      - Salamandra
-![](https://upload.wikimedia.org/wikipedia/commons/0/04/Fenix_highresulution.svg)
+![](https://i.pinimg.com/originals/fa/55/cc/fa55ccdcf2f855379a044169ab61c156.jpg)
      - Fénix
 ![](https://upload.wikimedia.org/wikipedia/commons/0/04/Fenix_highresulution.svg)
 3. Aire
