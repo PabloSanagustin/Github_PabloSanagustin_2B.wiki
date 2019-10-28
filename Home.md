@@ -1,16 +1,16 @@
 # Los 4 elementos y sus seres mitológicos
 
 1. Tierra
-  - Centauro
-  - Enano
+     - Centauro
+     - Enano
 2. Fuego
-  - Salamandra
-  - Fénix
+     - Salamandra
+     - Fénix
 3. Aire
-  -Grifo
-  - Roc
+     - Grifo
+     - Roc
 4. Agua
-  - Sirena
-  - Leviatán
+     - Sirena
+     - Leviatán
 
 
