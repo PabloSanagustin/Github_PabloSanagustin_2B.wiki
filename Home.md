@@ -64,4 +64,4 @@
 |   Hércules	|   12 Trabajos	|   Fuerza	|   Cerbero	|
 |   Ulises	|   Asalto de troya, llegar a casa...	|   Arco	|   Polifemo	|
 
-[Siguiente Página](Libros de mitología)
+[Siguiente Página](Libros%20de%20mitología)
