@@ -21,7 +21,7 @@
 ![](https://upload.wikimedia.org/wikipedia/commons/9/9d/Destruction_of_Leviathan.png)
 
 
-| Héroes  | Hazañas  | Monstruos  |   |   |
+| Héroes  | Hazañas  | Monstruos  | 
 |:-:|:-:|:-:|:-:|---|
 |   |   |   |   |   |
 |   |   |   |   |   |
