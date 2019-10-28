@@ -14,8 +14,6 @@
 
 ![](https://sigificadoyorigen.files.wordpress.com/2010/06/enano_grumpy.jpg)
 
-[Siguiente Página](Libros de mitología)
-
 
 2. Fuego
 
@@ -65,3 +63,5 @@
 |:-:	|:-:	|:-:	|---	|
 |   Hércules	|   12 Trabajos	|   Fuerza	|   Cerbero	|
 |   Ulises	|   Asalto de troya, llegar a casa...	|   Arco	|   Polifemo	|
+
+[Siguiente Página](Libros de mitología)
