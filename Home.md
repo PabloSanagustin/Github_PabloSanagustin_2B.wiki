@@ -1,6 +1,8 @@
 # Los 4 elementos y sus seres mitológicos
 
 1. Tierra
+
+
      - Centauro
 
 
@@ -12,6 +14,8 @@
 
 ![](https://sigificadoyorigen.files.wordpress.com/2010/06/enano_grumpy.jpg)
 2. Fuego
+
+
      - Salamandra
 
 
@@ -37,6 +41,8 @@
 
 
 4. Agua
+
+
      - Sirena
 
 
